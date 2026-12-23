@@ -67,7 +67,7 @@ Items not covered under the GameTest system:
 
 # Version Support
 
-This datapack uses overlays to support versions 1.21.6-26.3.
+This datapack uses overlays to support versions 1.21.6-26.4.
 
 ## Older Versions
 

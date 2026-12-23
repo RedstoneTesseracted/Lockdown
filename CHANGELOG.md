@@ -1,3 +1,10 @@
+# Release 4.2
+
+## Changes
+
+* Added support for 26.4
+
+
 # Release 4.1
 
 * Fixed pack metadata still marking 1.21.5 as supported

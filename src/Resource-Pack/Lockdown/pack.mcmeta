@@ -1,12 +1,12 @@
 {
   "pack": {
-    "pack_format": 97,
+    "pack_format": 104,
     "supported_formats": {
       "min_inclusive": 63,
-      "max_inclusive": 97
+      "max_inclusive": 104
     },
     "min_format": 63,
-    "max_format": 97,
+    "max_format": 104,
     "description": [{"text":"Lockdown: ","color":"green"},{"text":"By Redstone⁴","color":"red"}]
   },
   "overlays": {

@@ -124,7 +124,7 @@ execute unless score lockdown.player_id_counter lockdown.global matches -2147483
 scoreboard objectives add lockdown.creation_version.major dummy
 scoreboard objectives add lockdown.creation_version.minor dummy
 scoreboard players set lockdown.pack_version.major lockdown.constant 4
-scoreboard players set lockdown.pack_version.minor lockdown.constant 0
+scoreboard players set lockdown.pack_version.minor lockdown.constant 2
 
 #tellraw @a {translate: "lockdown.messages.welcome.version", color: "green", with: [{text: "R3", color: "blue"}]}
 
